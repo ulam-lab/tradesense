@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Environments
+agent-env/
+
+# Data & Downloads
+data/
+download_prepare_data/binance_data*
+scripts/data/*.csv
+
+# Machine Learning Artifacts
+mlartifacts/
+mlruns/
+models/*.zip
+models/*.pt
+models/*.h5
+
+# Logs & Profiling
+logs/
+*.log
+etl_profile.prof
+
+# Temporary & Experiment Results
+best_solution.txt
+
+# IDE & Editors
+.vscode/
+.cursor/
+.cursorrules
+.cursorignore
+
+# Environment Variables
+.env
